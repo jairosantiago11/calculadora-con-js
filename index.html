@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora</title>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <div class="calc-outer">
+
+    <!-- Pantalla con los 4 campos -->
+    <div class="screen">
+      <div class="screen-cell" id="inputNum1">0</div>
+      <div class="screen-cell op" id="inputOperation"></div>
+      <div class="screen-cell" id="inputNum2"></div>
+      <div class="screen-cell res" id="resultado"></div>
+    </div>
+
+    <!-- Teclado de botones -->
+    <div class="keypad">
+
+      <button class="btn clear" onclick="limpiar()">C</button>
+      <button class="btn clear" onclick="limpiar()">←</button>
+      <button class="btn" onclick="elegirOperacion('/')">/</button>
+      <button class="btn" onclick="elegirOperacion('*')">*</button>
+
+      <button class="btn" onclick="agregarNumero('7')">7</button>
+      <button class="btn" onclick="agregarNumero('8')">8</button>
+      <button class="btn" onclick="agregarNumero('9')">9</button>
+      <button class="btn" onclick="elegirOperacion('-')">-</button>
+
+      <button class="btn" onclick="agregarNumero('4')">4</button>
+      <button class="btn" onclick="agregarNumero('5')">5</button>
+      <button class="btn" onclick="agregarNumero('6')">6</button>
+      <button class="btn" onclick="elegirOperacion('+')">+</button>
+
+      <button class="btn" onclick="agregarNumero('1')">1</button>
+      <button class="btn" onclick="agregarNumero('2')">2</button>
+      <button class="btn" onclick="agregarNumero('3')">3</button>
+      <button class="btn equals" onclick="calcular()">=</button>
+
+      <button class="btn zero" onclick="agregarNumero('0')">0</button>
+      <button class="btn" onclick="agregarNumero('.')">.</button>
+
+    </div>
+  </div>
+
+  <script src="calculadora.js"></script>
+
+</body>
+</html>

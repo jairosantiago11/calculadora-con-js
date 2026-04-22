@@ -1,0 +1,114 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Centrar la calculadora en la página */
+body {
+  background-color: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: monospace;
+}
+
+/* Cuerpo exterior de la calculadora */
+.calc-outer {
+  background-color: #22e022;
+  border-radius: 20px;
+  padding: 20px;
+  width: 300px;
+}
+
+/* Pantalla - muestra los 4 campos */
+.screen {
+  background-color: #0A2A5E;
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin-bottom: 18px;
+
+  display: grid;
+  grid-template-columns: 1fr auto 1fr auto;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Cada celda de la pantalla */
+.screen-cell {
+  font-size: 18px;
+  font-weight: bold;
+  color: #ffffff;
+  text-align: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Celda del operador*/
+.screen-cell.op {
+  color: #22E0E0;
+  font-size: 20px;
+}
+
+/* Celda del resultado*/
+.screen-cell.res {
+  color: #22E0E0;
+}
+
+/* Grid de botones - 4 columnas */
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+/* Estilo base de cada botón */
+.btn {
+  background-color: #0A3A7A;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  font-family: monospace;
+  height: 58px;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  transition: background-color 0.1s, transform 0.08s;
+}
+
+
+/* Efecto al hacer click */
+.btn:active {
+  transform: scale(0.94);
+  background-color: #0A2A5E;
+}
+
+/* Botón igual - rojo/rosa, ocupa 2 filas */
+.btn.equals {
+  background-color: #E05070;
+  grid-row: span 2;
+  height: 100%;
+}
+
+.btn.equals:hover  { background-color: #C03050; }
+.btn.equals:active { background-color: #A02040; }
+
+/* Botón 0 - ocupa 2 columnas */
+.btn.zero {
+  grid-column: span 2;
+}
+
+/* Botones C y ← con azul más oscuro */
+.btn.clear {
+  background-color: #0A2A5E;
+}
+
+.btn.clear:hover  { background-color: #061A40; }
